@@ -43,10 +43,9 @@ import java.util.Optional;
  */
 
 @RegisterProvider(BadRequestResponseMapper.class)
-@RegisterProvider(ForbiddenResponseMapper.class)
+@RegisterProvider(AuthorizationResponseMapper.class)
 @RegisterClientHeaders(AuthHeaderFactory.class)
 @RequestScoped
-@RegisterProvider(BadRequestResponseMapper.class)
 @RegisterRestClient  // baseUri is defined in `src/resources/META-INF/microprofile-config.properties
 public interface TodoItemDtoMpRestClient {
 

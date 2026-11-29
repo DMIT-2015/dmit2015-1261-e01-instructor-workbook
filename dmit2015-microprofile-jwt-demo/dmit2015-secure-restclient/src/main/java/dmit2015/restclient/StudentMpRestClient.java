@@ -12,7 +12,7 @@ import java.util.List;
 import java.util.Optional;
 
 @RegisterProvider(BadRequestResponseMapper.class)
-@RegisterProvider(ForbiddenResponseMapper.class)
+@RegisterProvider(AuthorizationResponseMapper.class)
 @RegisterClientHeaders(AuthHeaderFactory.class)
 @RequestScoped
 @RegisterRestClient // baseUri is defined in `src/resources/META-INF/microprofile-config.properties
